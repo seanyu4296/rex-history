@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rex-history"
+version = "0.1.0"
+description = "Durable session, tab, pane, and agent history + interactive picker for Rex"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+rex-history = "rex_history.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
